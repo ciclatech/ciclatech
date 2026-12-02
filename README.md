@@ -1,16 +1,48 @@
-## Hi there 👋
 
-<!--
-**ciclatech/ciclatech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# ✨ CiclaTech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Transformando ideias em tecnologia.
+
+Desenvolvimento de aplicativos, soluções digitais e experiências criativas.
+
+</div>
+
+---
+
+## 💜 Sobre a CiclaTech
+
+A CiclaTech é uma marca independente de tecnologia dedicada à criação e desenvolvimento de aplicativos e soluções digitais.
+
+Nosso objetivo é transformar ideias em projetos reais, unindo criatividade, tecnologia e inovação.
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+**Flutter · Dart · Firebase · Google Cloud · Git · GitHub**
+
+</div>
+
+## 📱 Projetos
+
+| Projeto | Descrição |
+|---|---|
+| Meu Pet & Veti | Gestão e cuidado de animais de estimação |
+| Quiz Tech | Jogos e desafios de tecnologia e programação |
+| CiclaCards | Materiais pedagógicos digitais |
+| CimeObras | Calculadora de materiais para construção |
+
+## 🌐 Encontre a CiclaTech
+
+- [TikTok](https://www.tiktok.com/@ciclatech)
+- [Instagram](https://www.instagram.com/cicla.tech)
+
+---
+
+<div align="center">
+
+**CiclaTech** · Tecnologia, criatividade e inovação. 🚀
+
+</div>

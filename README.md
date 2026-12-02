@@ -22,7 +22,7 @@
 
 ---
 
-## 💜 Sobre a CiclaTech
+## Sobre a CiclaTech
 
 A **CiclaTech** é uma marca independente de tecnologia dedicada à criação e ao desenvolvimento de aplicativos e soluções digitais.
 
@@ -30,14 +30,14 @@ Acreditamos que boas ideias podem se transformar em experiências digitais capaz
 
 | | |
 |:---|:---|
-| 💡 **Criatividade** | Da ideia ao protótipo, com um olhar cuidadoso para cada detalhe. |
-| 📱 **Aplicativos mobile** | Experiências pensadas para o dia a dia, na palma da mão. |
-| 💻 **Soluções digitais** | Ferramentas que facilitam tarefas e conectam pessoas. |
-| 🚀 **Inovação** | Aprendizado contínuo, sempre evoluindo. |
+|  **Criatividade** | Da ideia ao protótipo, com um olhar cuidadoso para cada detalhe. |
+|  **Aplicativos mobile** | Experiências pensadas para o dia a dia, na palma da mão. |
+|  **Soluções digitais** | Ferramentas que facilitam tarefas e conectam pessoas. |
+|  **Inovação** | Aprendizado contínuo, sempre evoluindo. |
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <div align="center">
 
@@ -47,7 +47,7 @@ Acreditamos que boas ideias podem se transformar em experiências digitais capaz
 
 ---
 
-## 🎮 Dê uma pausa e estoure as estrelas!
+##  Dê uma pausa e estoure as estrelas!
 
 <div align="center">
 
@@ -61,25 +61,25 @@ Acreditamos que boas ideias podem se transformar em experiências digitais capaz
 
 ---
 
-## 📱 Nossos projetos
+##  Nossos projetos
 
 <div align="center">
 
 | Projeto | Descrição |
 |:---:|:---|
-| 🐾 **Meu Pet & Veti** | Aplicativo voltado ao cuidado e gerenciamento de serviços para animais de estimação. |
-| 🧠 **Quiz Tech** | Jogo de perguntas, conhecimentos e desafios de tecnologia e programação. |
-| 📚 **CiclaCards** | Materiais pedagógicos digitais na palma da sua mão. |
-| 🏗️ **CimeObras** | Calculadora de materiais e ferramentas para construção civil. |
-| 💬 **Lovi Frases** | Aplicativo de frases para diferentes momentos e inspirações. |
-| 🎓 **Pacily** | Solução digital voltada aos profissionais da educação. |
-| 💰 **CiclaFin** | Projeto de aplicativo para organização financeira. |
+|  **Meu Pet & Veti** | Aplicativo voltado ao cuidado e gerenciamento de serviços para animais de estimação. |
+|  **Quiz Tech** | Jogo de perguntas, conhecimentos e desafios de tecnologia e programação. |
+|  **CiclaCards** | Materiais pedagógicos digitais na palma da sua mão. |
+|  **CimeObras** | Calculadora de materiais e ferramentas para construção civil. |
+|  **Lovi Frases** | Aplicativo de frases para diferentes momentos e inspirações. |
+|  **Pacily** | Solução digital voltada aos profissionais da educação. |
+|  **CiclaFin** | Projeto de aplicativo para organização financeira. |
 
 </div>
 
 ---
 
-## 📊 GitHub da CiclaTech
+##  GitHub da CiclaTech
 
 <div align="center">
 
@@ -94,7 +94,7 @@ Acreditamos que boas ideias podem se transformar em experiências digitais capaz
 
 ---
 
-## 🌐 Acompanhe nossa jornada
+##  Acompanhe nossa jornada
 
 <div align="center">
 
@@ -114,7 +114,7 @@ Compartilhamos projetos, desenvolvimento de aplicativos, programação e experi�
 
 <br/><br/>
 
-### 💜 CiclaTech
+###  CiclaTech
 
 **Tecnologia, criatividade e inovação.**
 

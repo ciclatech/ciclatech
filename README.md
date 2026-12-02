@@ -79,20 +79,6 @@ Acreditamos que boas ideias podem se transformar em experiências digitais capaz
 
 ---
 
-##  GitHub da CiclaTech
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ciclatech&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true&title_color=F5D0FE&icon_color=C77DFF" alt="Estatísticas do GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ciclatech&layout=compact&theme=midnight-purple&hide_border=true&title_color=F5D0FE" alt="Linguagens mais usadas"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ciclatech&theme=midnight-purple&hide_border=true" alt="Sequência de contribuições"/>
-
-</div>
-
----
 
 ##  Acompanhe nossa jornada
 

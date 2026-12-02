@@ -19,7 +19,7 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>✦ ESTOURE AS ESTRELAS ✦</h1>
+  <h1> ESTOURE AS ESTRELAS </h1>
   <canvas id="c" width="480" height="640"></canvas>
   <div class="hint">Mouse, dedo ou setas ← → movem o foguete • Toque/clique ou espaço para recomeçar</div>
 </div>
@@ -113,7 +113,7 @@ function loop(){
   if(over){
     ctx.fillStyle='rgba(16,0,43,.75)'; ctx.fillRect(0,0,W,H);
     ctx.fillStyle='#F5D0FE'; ctx.textAlign='center';
-    ctx.font='bold 34px Segoe UI, Arial'; ctx.fillText('Fim de jogo ✨',W/2,H/2-30);
+    ctx.font='bold 34px Segoe UI, Arial'; ctx.fillText('Fim de jogo ',W/2,H/2-30);
     ctx.font='22px Segoe UI, Arial'; ctx.fillText('Estrelas estouradas: '+score,W/2,H/2+10);
     ctx.font='16px Segoe UI, Arial'; ctx.fillText('Toque ou clique para jogar de novo',W/2,H/2+50);
   }
